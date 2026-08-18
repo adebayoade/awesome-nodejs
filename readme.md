@@ -634,6 +634,7 @@
 - [rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) - Brute-force and DDoS attack protection.
 - [crypto-hash](https://github.com/sindresorhus/crypto-hash) - Async non-blocking hashing.
 - [jose-simple](https://github.com/davesag/jose-simple) - Encryption and decryption of data using the JOSE (JSON Object Signing and Encryption) standard.
+- [LeetGuard](https://github.com/adebayoade/leetguard) - CLI tool to parse lockfiles and identify security anti-patterns across dependencies and source code, mapped to ISO 27001.
 
 ### Benchmarking
 
